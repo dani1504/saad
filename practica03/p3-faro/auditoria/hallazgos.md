@@ -12,7 +12,7 @@ Detrás de los dos puntos, **solo el dato**: sin la orden, sin la ruta y sin exp
 
 - A2 · Fichero con datos de alumnos que se ve en la web: alumnos-2026.csv
 - A2 · Contraseña del usuario profesor en la web: volante1
-- A2 · Versión del servicio que contesta sin contraseña en datos: Hydra v9.5
+- A2 · Versión del servicio que contesta sin contraseña en datos: 8.0.2
 
 ## Hallazgos
 
