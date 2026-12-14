@@ -9,6 +9,3 @@ IP            PORT   STATE SERVICE VERSION
 10.80.1.20    22/tcp open  ssh     OpenSSH 10.0p2 Debian 7+deb13u4 (protocol 2.0)
               6390/tcp open  metaedit-ws
 
-IP            PORT   STATE SERVICE VERSION
-10.80.1.32    80/tcp open  http    nginx
-
